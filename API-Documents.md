@@ -7,16 +7,16 @@
 | 사용자 | 민정 |  | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 |
 | 사용자 | 민정 |  | `GET` | `/users/<id>/assets` | 내 보유 NFTs |
 | metadata | 지헌 | 완료 | `GET` | `/metadata/collection/<id>` | 컬랙션 URI |
-| metadata | 지헌 |  | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 |
+| metadata | 지헌 | P | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 |
 | metadata | 지헌 | 완료 | `GET` | `/metadata/nft/<id>` | NFT URI |
-| metadata | 지헌 |  | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 |
+| metadata | 지헌 | P | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 |
 | explore | 민정 | P | `GET` | `/explore/collections` | 컬랙션 검색 창 |
 | collections | 민정 | P | `GET` | `/collections` | 컬랙션 리스트 |
 | collections | 지헌 | 완료 | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) |
 | collections | 지헌 | 완료 | `GET` | `/collections/<collection>` | 컬랙션 1개 상세 (+ 소속 NFTs) |
 | collections | 지헌 | 완료 | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA |
 | NFT | 민정 |  | `GET` | `/assets` | NFTs 리스트 |
-| NFT | 지헌 | P | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) |
+| NFT | 지헌 | 완료 | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) |
 | NFT | 민정 | P | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 |
 
 ## API Documents
