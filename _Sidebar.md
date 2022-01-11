@@ -5,7 +5,7 @@
   - [미정: 개발 규칙 (Rules)]()
   - [개발 로그 (Work Log)]()
 - 기획 (Plan)
-  - [생각 (Idea)]()
+  - [미정: 생각 (Idea)]()
   - [요건 (Requirements)]()
   - [기능 (Functions)]()
   - [데이터 흐름도 (DFD)]()
