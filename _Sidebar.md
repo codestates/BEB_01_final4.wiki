@@ -13,7 +13,6 @@
   - [UI 디자인 (Design)]()
   - [API Document]()
   - [미정: 프로토타입 (Prototype)]()
-  - [미정: FlowChart]()
 - 결과물 (Output)
   - [최종 화면 (App View)]()
   - [작동 방법 (How To Deploy)]()
