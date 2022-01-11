@@ -12,9 +12,9 @@
 | metadata | 박지헌 |  | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 |
 | explore | 이민정 | 진행 중 | `GET` | `/explore/collections` | 컬랙션 검색 창 |
 | collections | 이민정 | 진행 중 | `GET` | `/collections` | 컬랙션 리스트 |
-| collections | 박지헌 | 진행 중 | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) |
+| collections | 박지헌 | 완료 | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) |
 | collections | 박지헌 | 진행 중 | `GET` | `/collections/<collection>` | 컬랙션 1개 상세 (+ 소속 NFTs) |
-| collections | 박지헌 | 진행 중 | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA |
+| collections | 박지헌 | 완료 | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA |
 | NFT | 이민정 |  | `GET` | `/assets` | NFTs 리스트 |
 | NFT | 박지헌 | 진행 중 | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) |
 | NFT | 이민정 | 진행 중 | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 |
