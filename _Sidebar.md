@@ -2,6 +2,7 @@
 - 팀 (Team)
   - [팀 소개 (Team)]()
   - [팀원 소개 (Member)]()
+  - [미정: 개발 규칙 (Rules)]()
   - [개발 로그 (Work Log)]()
 - 기획 (Plan)
   - [생각 (Idea)]()
