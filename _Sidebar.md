@@ -1,17 +1,17 @@
 - [홈](https://github.com/codestates/BEB_01_final4/wiki)
 - 팀
-  - [Worklog](https://github.com/codestates/Memory.log-Client/wiki/%E2%9C%8F%EF%B8%8F)
-  - [Team Rule](https://github.com/codestates/Memory.log-Client/wiki/%F0%9F%9B%A0)
+  - [팀원 소개 (Member)]()
+  - [개발 규칙 (Rules)]()
 - 기획
-  - [Requirements](https://github.com/codestates/Memory.log-Client/wiki/Requirements)
-  - [DB schema](https://github.com/codestates/Memory.log-Client/wiki/DB-Schema)
-  - [Prototype](https://github.com/codestates/Memory.log-Client/wiki/Prototype)
-  - [Wireframe](https://github.com/codestates/Memory.log-Client/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/Memory.log-Client/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/Memory.log-Client/wiki/Final-App-Screen)
-  - [API](https://github.com/codestates/Memory.log-Client/wiki/API-Documents)
-  - [FlowChart](https://github.com/codestates/Memory.log-Client/wiki/Flow-Chart)
-
-- [기술 레퍼런스](https://github.com/codestates/Memory.log-Client/wiki/References)
-
-- [SideBar Guide Reference](https://github.com/codestates/Memory.log-Client/wiki/SideBar-,-Guide-Reference)
+  - [요건 (Requirements)]()
+  - [기능 (Functions)]()
+  - [데이터베이스 (DB schema)]()
+  - [프로토타입 (Prototype)]()
+  - [데이터 흐름도 (DFD)]()
+  - [UI 디자인 (Design)]()
+  - [API Document]()
+  - [FlowChart]()
+- 결과물
+  - [최종 화면 (App View)]()
+  - [문서 (Document)]()
+- [기술 레퍼런스]()
