@@ -1,6 +1,6 @@
 - [홈](https://github.com/codestates/BEB_01_final4/wiki)
 - 팀
-  - [팀원 소개 (Member)]()
+  - [팀 소개 (Team & Member)]()
   - [개발 규칙 (Rules)]()
 - 기획
   - [요건 (Requirements)]()
