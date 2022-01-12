@@ -1,14 +1,6 @@
-데이터 흐름도 (DFD)
-예시입니다..
+작성 중
 
-```sequence
-Alice->Bob: Hello Bob, how are you?
-Note right of Bob: Bob thinks
-Bob-->Alice: I am good thanks!
-```
+### 데이터 흐름도 (DFD)
+![nft_gganbu_DFD](https://user-images.githubusercontent.com/89739267/149167250-99dd890d-256b-4eaa-89ce-b95ae2c2ec12.png)
 
-
-# Flowchart
-### Client-Side flow chart[STATIC]
-![MemoryLogFlowChart](https://user-images.githubusercontent.com/48914716/89758476-db218700-db22-11ea-8b05-f70dbc37b59d.png)
 
