@@ -10,7 +10,7 @@
 | 사용자 | | `POST` | `/users/<id>` | 내 정보 수정 | |
 | 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
 | 사용자 || `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
-| metadata | | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | ✅ |
+| metadata | | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | |
 | metadata | | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 | opt |
 | metadata | | `GET` | `/metadata/nft/<id>` | NFT URI | |
 | metadata | | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 | opt |
