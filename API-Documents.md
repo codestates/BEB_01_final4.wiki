@@ -1,24 +1,37 @@
 ## API 개요
-|카테고리|작성자|작업 상태|type|path|설명|검증 완료?|
-|------|---|---|---|---|---|---|
-| 사용자 | 민정 | 완료 | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | |
-| 사용자 | 민정 | 완료 | `GET` | `/users/<id>` | 마이 페이지 (사용자 정보 + 보유 컬랙션s + 보유 NFTs | |
-| 사용자 | 민정 | 완료 | `POST` | `/users/<id>` | 내 정보 수정 | |
-| 사용자 | 민정 | 완료 | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
-| 사용자 | 민정 | 완료 | `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
-| metadata | 지헌 | 완료 | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | |
-| metadata | 지헌 | 완료 | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 | opt |
-| metadata | 지헌 | 완료 | `GET` | `/metadata/nft/<id>` | NFT URI | |
-| metadata | 지헌 | 완료 | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 | opt |
-| collections | 민정 | 완료 | `GET` | `/collections` | 컬랙션 리스트 | |
-| search | 지헌 | 완료 | `GET` | `/collections?search=` | 컬랙션 검색 | |
-| search | 지헌 | 완료 | `GET` | `/collections?searchname=` | 검색 창 관련 검색어 | opt |
-| collections | 지헌 | 완료 | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | |
-| collections | 지헌 | 완료 | `GET` | `/collections/<collection>` | 컬랙션 1개 상세 (+ 소속 NFTs) | |
-| collections | 지헌 | 완료 | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | |
-| NFT | 민정 | 완료 | `GET` | `/assets` | NFTs 리스트 | opt |
-| NFT | 지헌 | 완료 | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | |
-| NFT | 민정 | 완료 | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | |
+|카테고리|작업 상태|type|path|설명|사용중?|
+|------|---|---|---|---|---|
+| 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | |
+| 사용자 | **Updated** | `GET` | `/users/<id>` | 마이 페이지 (사용자 + 컬랙션s + 모든 NFTs | |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=mint` | 마이 페이지 (사용자 + 컬랙션s + 내가 민트한 NFTs | |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=selling` | 마이 페이지 (사용자 + 컬랙션s + 판매 중 NFTs | |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=history` | 마이 페이지 (사용자 + 컬랙션s + 내 거래내역 | |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=cancelled` | 마이 페이지 (사용자 + 컬랙션s + 내 취소내역 | |
+| 사용자 | | `POST` | `/users/<id>` | 내 정보 수정 | |
+| 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
+| 사용자 || `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
+| metadata | | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | |
+| metadata | | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 | opt |
+| metadata | | `GET` | `/metadata/nft/<id>` | NFT URI | |
+| metadata | | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 | opt |
+| collections | | `GET` | `/collections` | 컬랙션 리스트 | |
+| search | | `GET` | `/collections?search=` | 컬랙션 검색 | |
+| search | | `GET` | `/collections?searchname=` | 검색 창 관련 검색어 | opt |
+| collections | | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | |
+| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | |
+| collections | **NEW** | `GET` | `/collection/<symbol>?tab=selling` | 컬랙션 1개 상세 (+ 판매 중) | opt |
+| collections | **NEW** | `GET` | `/collection/<symbol>?tab=history` | 컬랙션 1개 상세 (+ 거래 내역) | |
+| collections | | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | |
+| NFT | | `GET` | `/assets` | NFTs 리스트 | opt |
+| NFT | | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | |
+| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | |
+| trade | **NEW** | `GET` | `/trades` | 기본 (판매 중 + 완료 + 취소) | opt |
+| trade | **NEW** | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
+| trade | **NEW** | `GET` | `/trades/history` | 모든 NFTs 거래완료 내역 | opt |
+
+
+
+
 
 ## API Documents
   
