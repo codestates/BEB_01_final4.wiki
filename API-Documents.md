@@ -1,7 +1,7 @@
 ## API 개요
 |카테고리|작업 상태|type|path|설명|사용중?|
 |------|---|---|---|---|---|
-| 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | |
+| 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | ✅ |
 | 사용자 | **Updated** | `GET` | `/users/<id>` | 마이 페이지 (사용자 + 컬랙션s + 모든 NFTs | |
 | 사용자 | **NEW** | `GET` | `/users/<id>?tab=mint` | 마이 페이지 (사용자 + 컬랙션s + 내가 민트한 NFTs | |
 | 사용자 | **NEW** | `GET` | `/users/<id>?tab=selling` | 마이 페이지 (사용자 + 컬랙션s + 판매 중 NFTs | |
@@ -10,21 +10,21 @@
 | 사용자 | | `POST` | `/users/<id>` | 내 정보 수정 | |
 | 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
 | 사용자 || `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
-| metadata | | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | |
+| metadata | | `GET` | `/metadata/collection/<id>` | 컬랙션 URI | ✅ |
 | metadata | | `POST` | `/metadata/collection/<id>` | 컬랙션 metadata 수정 | opt |
 | metadata | | `GET` | `/metadata/nft/<id>` | NFT URI | |
 | metadata | | `POST` | `/metadata/nft/<id>` | NFT metadata 수정 | opt |
-| collections | | `GET` | `/collections` | 컬랙션 리스트 | |
-| search | | `GET` | `/collections?search=` | 컬랙션 검색 | |
+| collections | | `GET` | `/collections` | 컬랙션 리스트 | ✅ |
+| search | | `GET` | `/collections?search=` | 컬랙션 검색 | ✅ |
 | search | | `GET` | `/collections?searchname=` | 검색 창 관련 검색어 | opt |
-| collections | | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | |
-| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | |
+| collections | | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | ✅ |
+| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | ✅ |
 | collections | **NEW** | `GET` | `/collection/<symbol>?tab=selling` | 컬랙션 1개 상세 (+ 판매 중) | opt |
 | collections | **NEW** | `GET` | `/collection/<symbol>?tab=history` | 컬랙션 1개 상세 (+ 거래 내역) | |
-| collections | | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | |
+| collections | | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | ✅ |
 | NFT | | `GET` | `/assets` | NFTs 리스트 | opt |
-| NFT | | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | |
-| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | |
+| NFT | | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | ✅ |
+| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | ✅ |
 | trade | **NEW** | `GET` | `/trades` | 기본 (판매 중 + 완료 + 취소) | opt |
 | trade | **NEW** | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
 | trade | **NEW** | `GET` | `/trades/history` | 모든 NFTs 거래완료 내역 | opt |
