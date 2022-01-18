@@ -20,12 +20,9 @@
 | main | **NEW** | `GET` | `/main/recentTrades` | 최근 Selling Trades 5개 <br/>default: 최근 거래 기준 조회<br/>?sort=price-high: 높은 가격순<br/>?status=complete: 완료된 거래 기준 조회 | |
 | main | **NEW** | `GET` | `/trades/topUser` | 가장 많은 NFT 보유 회원 5명| |
 
+  
 
 ## API (optional)
-|카테고리|작업 상태|type|path|설명|사용중?|
-|------|---|---|---|---|---|
-| 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | ✅ |
-
 |카테고리|작업 상태|type|path|설명|사용중?|
 |------|---|---|---|---|---|
 | 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
