@@ -29,9 +29,8 @@
 | trade | **NEW** | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
 | trade | **NEW** | `GET` | `/trades/history` | 모든 NFTs 거래완료 내역 | opt |
 | main | **NEW** | `GET` | `/main/recentNFTs` | 최근 생성된 NFT 5개 | opt |
-| main | **NEW** | `GET` | `/main/recentTrades` | 최근 Selling Trades 5개</br>default: 최근 거래</br>sort=price-high: 높은 가격순 | opt |
+| main | **NEW** | `GET` | `/main/recentTrades` | 최근 Selling Trades 5개</br>default: 최근 거래 기준 조회</br>?sort=price-high: 높은 가격순<br/>?status=complete: 완료된 거래 기준 조회 | opt |
 | main | **NEW** | `GET` | `/trades/topUser` | 가장 많은 NFT 보유 회원 5명| opt |
-| main | **NEW** | `GET` | `/trades/sellingTopNFTs` | 판매 중인 가장 비싼 NFT 5개| opt |
 
 
 
