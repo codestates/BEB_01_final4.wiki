@@ -22,8 +22,12 @@
 
 
 ## API (optional)
-|------|---|---|---|---|---|
 |카테고리|작업 상태|type|path|설명|사용중?|
+|------|---|---|---|---|---|
+| 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | ✅ |
+
+|카테고리|작업 상태|type|path|설명|사용중?|
+|------|---|---|---|---|---|
 | 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
 | 사용자 || `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
 | metadata | | `GET` | `/metadata/collection/<symbol>` | 컬랙션 URI | opt |
