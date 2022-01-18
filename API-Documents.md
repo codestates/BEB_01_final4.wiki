@@ -2,23 +2,23 @@
 |카테고리|작업 상태|type|path|설명|사용중?|
 |------|---|---|---|---|---|
 | 사용자 | | `POST` | `/users` | 내 정보 생성(닉네임, 프로필URI, 메일주소 등) + 내 보유 NFTs | ✅ |
-| 사용자 | **Updated검증rent필요** | `GET` | `/users/<id>` | 마이 페이지 (사용자 + 컬랙션s + 모든 NFTs) | 대여 |
+| 사용자 | **Updated** | `GET` | `/users/<id>` | 마이 페이지 (사용자 + 컬랙션s + 모든 NFTs) | 대여 |
 | 사용자 | | `GET` | `/users/<id>?tab=mint` | 마이 페이지 (+ 내가 민트한 NFTs) | ✅ |
 | 사용자 | | `GET` | `/users/<id>?tab=selling` | 마이 페이지 (+ 판매 중 NFTs) | ✅ |
 | 사용자 | | `GET` | `/users/<id>?tab=history` | 마이 페이지 (+ 내 거래내역) | ✅ |
 | 사용자 | | `GET` | `/users/<id>?tab=cancelled` | 마이 페이지 (+ 내 거래취소내역) | ✅ |
 | 사용자 | **NEW** | `GET` | `/users/<id>?tab=lend` | 마이 페이지 (+ 대여 등록한 NFTs) | 대여 |
-| 사용자 | **NEW검증rent필요** | `GET` | `/users/<id>?tab=rent` | 마이 페이지 (+ 대여 중인) | 대여 |
-| 사용자 | **NEW검증completed필요** | `GET` | `/users/<id>?tab=rent-history` | 마이 페이지 (+ 내 대여내역) | 대여 |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=rent` | 마이 페이지 (+ 대여 중인) | 대여 |
+| 사용자 | **NEW** | `GET` | `/users/<id>?tab=rent-history` | 마이 페이지 (+ 내 대여내역) | 대여 |
 | 사용자 | | `POST` | `/users/<id>` | 내 정보 수정 | |
 | collections | | `GET` | `/collections` | 컬랙션 리스트 | ✅ |
 | search | | `GET` | `/collections?search=` | 컬랙션 검색 | ✅ |
 | collections | | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | ✅ |
-| collections | **Updated검증rent필요** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | 대여 |
+| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | 대여 |
 | collections | **NEW** | `GET` | `/collection/<symbol>?tab=history` | 컬랙션 1개 상세 (+ 거래 내역) | |
 | collections | | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | ✅ |
 | NFT | | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | ✅ |
-| NFT | **Updated검증rent필요** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | 대여 |
+| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | 대여 |
 | main | **NEW** | `GET` | `/main/recentNFTs` | 최근 생성된 NFT 5개 | |
 | main | **NEW** | `GET` | `/main/recentTrades` | 최근 Selling Trades 5개 <br/>default: 최근 거래 기준 조회<br/>?sort=price-high: 높은 가격순<br/>?status=complete: 완료된 거래 기준 조회 | |
 | main | **NEW** | `GET` | `/trades/topUser` | 가장 많은 NFT 보유 회원 5명| |
@@ -36,8 +36,8 @@
 | metadata | | `POST` | `/metadata/nft/<tokenid>` | NFT metadata 수정 | opt |
 | search | | `GET` | `/collections?searchname=` | 검색 창 관련 검색어 | opt |
 | collections | | `GET` | `/collection/<symbol>?tab=selling` | 컬랙션 1개 (+ 판매 중 NFT) | opt |
-| collections | **NEW검증rent필요** | `GET` | `/collection/<symbol>?tab=lend` | 컬랙션 1개 (+ 대여 가능 NFT) | opt |
-| collections | **NEW검증rent필요** | `GET` | `/collection/<symbol>?tab=rent` | 컬랙션 1개 (+ 대여 중 NFT) | opt |
+| collections | **NEW** | `GET` | `/collection/<symbol>?tab=lend` | 컬랙션 1개 (+ 대여 가능 NFT) | opt |
+| collections | **NEW** | `GET` | `/collection/<symbol>?tab=rent` | 컬랙션 1개 (+ 대여 중 NFT) | opt |
 | NFT | | `GET` | `/assets` | NFTs 리스트 | opt |
 | trade | | `GET` | `/trades` | 기본 (판매 중 + 완료 + 취소) | opt |
 | trade | | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
