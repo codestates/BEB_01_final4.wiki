@@ -22,6 +22,7 @@
 
 
 ## API (optional)
+|------|---|---|---|---|---|
 |카테고리|작업 상태|type|path|설명|사용중?|
 | 사용자 | | `GET` | `/users/<id>/collections` | 내 보유 컬랙션 => `/users/<id>` 로 대체 | opt |
 | 사용자 || `GET` | `/users/<id>/assets` | 내 보유 NFTs => `/users/<id>` 로 대체 | opt |
