@@ -44,8 +44,8 @@
 | trade | | `GET` | `/trades/history` | 모든 NFTs 거래완료 내역 | opt |
 | rent | **NEW** | `GET` | `/rents` | 기본 (대여등록된 + 대여사용중인 + 완료) | opt |
 | rent | **NEW** | `GET` | `/rents/lend` | 대여 등록된 | opt |
-| rent | **NEW** | `GET` | `/rentS/rent` | 대여 사용중인 | opt |
-| rent | **NEW** | `GET` | `/trades/history` | 대여종료 내역 | opt |
+| rent | **NEW** | `GET` | `/rents/rent` | 대여 사용중인 | opt |
+| rent | **NEW** | `GET` | `/rents/history` | 대여종료 내역 | opt |
 
 
 ## API Documents
