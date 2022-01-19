@@ -42,10 +42,10 @@
 | trade | | `GET` | `/trades` | 기본 (판매 중 + 완료 + 취소) | opt |
 | trade | | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
 | trade | | `GET` | `/trades/history` | 모든 NFTs 거래완료 내역 | opt |
-| rent | | `GET` | `/rents` | 기본 (대여등록된 + 대여사용중인 + 완료) | opt |
-| rent | | `GET` | `/trades/lend` | 모든 NFTs 대여 등록된 | opt |
-| rent | | `GET` | `/trades/rent` | 모든 NFTs 대여 사용중인 | opt |
-| rent | | `GET` | `/trades/history` | 모든 NFTs 대여종료 내역 | opt |
+| rent | **NEW** | `GET` | `/rents` | 기본 (대여등록된 + 대여사용중인 + 완료) | opt |
+| rent | **NEW** | `GET` | `/rents/lend` | 대여 등록된 | opt |
+| rent | **NEW** | `GET` | `/rentS/rent` | 대여 사용중인 | opt |
+| rent | **NEW** | `GET` | `/trades/history` | 대여종료 내역 | opt |
 
 
 ## API Documents
