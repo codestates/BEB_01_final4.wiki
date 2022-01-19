@@ -36,8 +36,8 @@
 | metadata | | `POST` | `/metadata/nft/<tokenid>` | NFT metadata 수정 | opt |
 | search | | `GET` | `/collections?searchname=` | 검색 창 관련 검색어 | opt |
 | collections | | `GET` | `/collection/<symbol>?tab=selling` | 컬랙션 1개 (+ 판매 중 NFT) | opt |
-| collections | **NEW** | `GET` | `/collection/<symbol>?tab=lend` | 컬랙션 1개 (+ 대여 가능 NFT) | opt |
-| collections | **NEW** | `GET` | `/collection/<symbol>?tab=rent` | 컬랙션 1개 (+ 대여 중 NFT) | opt |
+| collections | **NEW** | `GET` | `/collections/<symbol>?tab=lend` | 컬랙션 1개 (+ 대여 가능 NFT) | opt |
+| collections | **NEW** | `GET` | `/collections/<symbol>?tab=rent` | 컬랙션 1개 (+ 대여 중 NFT) | opt |
 | NFT | | `GET` | `/assets` | NFTs 리스트 | opt |
 | trade | | `GET` | `/trades` | 기본 (판매 중 + 완료 + 취소) | opt |
 | trade | | `GET` | `/trades/selling` | 모든 NFTs 판매 중 | opt |
