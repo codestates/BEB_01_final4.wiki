@@ -14,11 +14,11 @@
 | collections | | `GET` | `/collections` | 컬랙션 리스트 | ✅ |
 | search | | `GET` | `/collections?search=` | 컬랙션 검색 | ✅ |
 | collections | | `POST` | `/collections` | 컬랙션 생성 (metadata 정보 회신) | ✅ |
-| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | 대여 |
+| collections | **Updated** | `GET` | `/collections/<symbol>` | 컬랙션 1개 상세 (+ 모든 NFTs) | ✅ |
 | collections | **NEW** | `GET` | `/collection/<symbol>?tab=history` | 컬랙션 1개 상세 (+ 거래 내역) | |
 | collections | | `POST` | `/collections/<collection>` | 컬랙션 생성 후 CA | ✅ |
 | NFT | | `POST` | `/assets` | NFTs 생성 (메타데이터 정보 회신) | ✅ |
-| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | 대여 |
+| NFT | **Updated** | `GET` | `/assets/<collection>/<id>` | NFT 1개 상세 | ✅ |
 | main | **NEW** | `GET` | `/main/recentNFTs` | 최근 생성된 NFT 5개 | |
 | main | **NEW** | `GET` | `/main/recentTrades` | 최근 Selling Trades 5개 <br/>default: 최근 거래 기준 조회<br/>?sort=price-high: 높은 가격순<br/>?status=complete: 완료된 거래 기준 조회 | |
 | main | **NEW** | `GET` | `/trades/topUser` | 가장 많은 NFT 보유 회원 5명| |
