@@ -10,6 +10,7 @@
   - [미정: 기능 (Functions)](https://github.com/codestates/BEB_01_final4/wiki/%EA%B8%B0%EB%8A%A5-(Functions))
   - [데이터 흐름도 (DFD)](https://github.com/codestates/BEB_01_final4/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%9D%90%EB%A6%84%EB%8F%84-(DFD))
   - [데이터베이스 (DB schema)](https://github.com/codestates/BEB_01_final4/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-(DB-schema))
+  - [시스템 구성도](https://github.com/codestates/BEB_01_final4/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%84%B1%EB%8F%84)
   - [UI 디자인 (Design)](https://github.com/codestates/BEB_01_final4/wiki/UI-%EB%94%94%EC%9E%90%EC%9D%B8-(Design))
   - [API Document](https://github.com/codestates/BEB_01_final4/wiki/API-Documents)
   - [미정: 프로토타입 (Prototype)](https://github.com/codestates/BEB_01_final4/wiki/%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85-(Prototype))
