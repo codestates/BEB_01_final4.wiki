@@ -100,16 +100,12 @@
   <li>Stack: JavaScript, Node JS, React, Web3.js, Solidity</li>
   <li><span>Contributions</span>
 <ul>
-  <li>
-<ul>
-<li><p>프론트엔드 개발</p></li>
-<li>
+  <li><p>프론트엔드 개발</p></li>
 <ul>
 <li>레이아웃, UI 구성</li>
 <li>일부 모바일 지원</li>
 <li>글로벌 상태(state) 관리</li>
 </ul>
-</li>
 
 <li>
 <p>web3.js를 이용한 블록체인 네트워크와 인터렉션</p>
@@ -117,7 +113,7 @@
 <li>지갑 연결</li>
 <li>스마트 컨트랙트 호출</li>
 </ul>
-</li>
+
 <li><p>스마트 컨트랙트 테스트</p></li>
 <li><p>백엔드 API 테스트</p></li>
 </ul>
