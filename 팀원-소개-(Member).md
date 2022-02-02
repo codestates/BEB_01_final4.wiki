@@ -37,9 +37,9 @@
     <ul>
       <li> 
 <ul>
-<li>
-**Ethereum ERC-721 contract 제작**
-</li>
+
+<strong>Ethereum ERC-721 contract 제작</strong>
+
 <li>NFT minting</li>
 <li>NFT 판매 등록</li>
 <li>NFT 대여 등록</li>
