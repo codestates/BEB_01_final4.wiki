@@ -5,181 +5,122 @@
 <br>
 <br>
 <details>
+<summary>박지헌(팀장)</summary>
+<ul>
+<li><a href=https://github.com/parkjihon>Github</a></li>
+<li> <a href=https://velog.io/@jihonee>Blog</a></li>
+  <li>Position: PM, Back-end, Front-end</li>
+  <li>Stack: JavaScript, Node JS, React, Web3.js, Solidity, Mysql</li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>프로젝트 아이디어 제안</li>
+<li>프로젝트 관리 (PM)</li>
+<li>Block Explorer (daemon) 설계</li>
+<li>Blockchain Back-up Database 설계</li>
+<li>백앤드 개발</li>
+<li>프론트 개발 지원</li>
+    </ul>
+
+</details>
+<br>
+<details>
 <summary>이민석</summary>
 <ul>
-<li><a href=https://github.com/sokim1616><img src=https://img.shields.io/badge/Github-sokim1616-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Full Stack</li>
-  <li>Stack: NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element</li>
-  <li><span>Contributions</span>
-    <ul>
-      <li>
-    <strong>Basic</strong>
-    <ul>
-      <li>아이디어 기획</li>
-      <li>프로젝트 전체적인 흐름 및 태스크 관리</li>
-      <li>전체적인 앱 디자인 및 figma 작업</li>
-      <li>스플래시 스크린 디자인 및 구현</li>
-      </li>
-    </ul>
-<ul>
 <li>
-    <strong>Front</strong>
-    <ul>
-      <li>친구 목록 페이지 구현</li>
-      <li>친구 검색 페이지 구현</li>
-      <li>검색창 소문자 기능</li>
-      <li>친구 목록에서 검색, 스토리보드 페이지 Redirect</li>
-      <li>Camera 기록창 placeholder</li>
-    </ul>
-  </li>  
-</ul>
-<ul>
+<a href=https://github.com/mindol8>Github</a></li>
 <li>
-    <strong>Back</strong>
-    <ul>
-      <li>유저 컨트롤러</li>
-      <li>로그인 기능</li>
-      <li>회원가입 기능</li>
-      <li>로그아웃 기능</li>
-    </ul>
-  </li>  
-</ul>
-</details>
-<br>
-<details>
-<summary>경두현</summary>
-<ul>
-<li>
-<a href=https://github.com/kyung-douhyun><img src=https://img.shields.io/badge/Github-kyungdouhyun-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Full-Stack</li>
+<a href=https://candle-pegasus-26a.notion.site/Min-Seog-s-Blog-2e26e978c9624d8bab25a0b70c02aaf8>Blog</a></li>
+  <li>Position: Smart-contract 설계 및 개발</li>
   <li>Stack</li>
-<p>NODE js, EXPRESS, MYSql, Sequelize, React-Native, React-Hooks, React-Navigation, React-Native-Element, Firebase-Auth</p>
+<p>JavaScript, Node JS, React, Web3.js, Solidity, Python</p>
   <li><span>Contributions</span>
     <ul>
-      <li> 서버 사이드(All)</li>
-      <li> MYSql-Sequelize-CLI 구성</li>
-      <li> 유저 컨트롤러(상태메세지 변경, 유저이름 변경, 유저정보 요청)</li>
-      <li> 포토 컨트롤러(사진 업로드, 사진 삭제, 스토리보드 요청, 사진 설명 업데이트)</li>
-      <li> 팔로우 컨트롤러(친구 팔로우, 친구 언팔로우, 팔로우 목록 요청)</li>
-      <li> 클라이언트 사이드(friend list, config, social login, UI/UX)</li>
-      <li> Friend List(친구리스트 페이지, 친구 찾기 페이지, 친구 찾기 기능, 팔로우 기능, 언팔로우 기능, 친구 스토리보드 관람 기능)</li>
-      <li> Config(프로필 표시, 유저 이름 변경 기능, 상태 메세지 변경 기능, 앱 정보 표시, how to use, team 소개, 로그아웃)</li>
-      <li> Firebase-Auth Social Login(구글 로그인, 페이스북 로그인)</li>
-      <li> 앱 전체 UI/UX 디자인</li>
-    </ul>
-</ul>
-</details>
-<br>
-<details>
-<summary>김현규</summary>
+      <li> 
 <ul>
-<li><a href=https://github.com/codeFabian><img src=https://img.shields.io/badge/Github-codeFabian-181717?style=for-the-badge&logo=GitHub/></a></li>
-  <li>Position: Front-End</li>
-  <li>Stack: React Native, React Navigation, React(Hook) Typescript</li>
-  <li><span>Contributions</span>
-    <ul>
-      <li>
-    <strong>초기 지도 구현</strong>
-    <ul>
-      <li>사용자 위치기반 Geolocation</li>
-      <li>사용자 위치에 대한 마커 표시</li>
-      <li>현재 위치 마커에 대한 description 마커표시</li>
-      <li>사용자 이미지 마커 구현</li>
-      </li>
-    </ul>
-  </li>
-      <ul>
-      <li>
-    <strong>설정 페이지 구현</strong>
-    <ul>
-      <li>how to use, team 소개, app정보 구현</li>
-      <li>Overlay Modal을 통한 app 사용법 적용</li>
-      <li>Meet our Crew 구성</li>
-      </li>
-    </ul>
-      <li>Q & A 부분, 사용자의 이메일 전송기능</li>
-      <li>사진 공유기능 </li>
-      <li>친구리스트 구현</li>
-    </ol>
-</ul>
-</details>
-<br>
-<details>
-<summary>변민우</summary>
-<ul>
-  <li><a href=https://github.com/bombamong><img src=https://img.shields.io/badge/Github-bombamong-181717?style=for-the-badge&logo=GitHub/></a> 
- </li>
-  <li>Position:</li>
-  <li>Stack</li>
-  <li><span>Contributions</span>
-<ul>
-  <li>
-    <strong>로그인(signin, signup and signout)</strong>
-    <ul>
-      <li>Signin (non-social login)</li>
-      <li>Signup screen</li>
-      <li>Custom Toast component
-        <ul>
-          <li> 표시되는 메세지와 클릭시 실행되는 함수 props 로 받는 컴퍼넌트</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <strong>카메라</strong>
-    <ul>
-      <li>사진 찍기 기능</li>
-      <li>사진 저장 기능 (서버 전달)</li>
-      <li>사진 미리보기
-        <ul>
-          <li>사진 미리보기 modal</li>
-          <li>사진에 대한 description 작성</li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>
-    <strong>스토리보드</strong>
-    <ul>
-      <li>유저 사진 렌더링</li>
-      <li>사진 미리보기
-        <ul>
-          <li>사진 description 업데이트</li>
-        </ul>
-      </li>
-      <li>사진 삭제
-        <ul>
-          <li>여러 장 동시 삭제</li>
-        </ul>
-      </li>
-      <li>사진 공유</li>
-    </ul>
-  </li>
-  <li>
-    <strong>지도</strong>
-    <ul>
-      <li>사진 location 데이터로 지도에 마커 표시</li>
-      <li>마커 선택 시 콜아웃 컴퍼넌트 렌더링</li>
-      <li>콜아웃 컴퍼넌트 뒤집기</li>
-      <li>위성 모드</li>
-      <li>위치 추적 모드</li>
-    </ul>
-  </li>
-  <li>
-    <strong>FocusAwareStatusBar</strong>
-    <ul>
-      <li>배경에 따라 스테이터스 바 변경</li>
-    </ul>
-  </li>
-  <li>
-    <strong>유저 프로필</strong>
-    <ul>
-      <li>유저 사진, 이메일과 상태 메세지 표시</li>
-      <li>상태 메세지 업데이트 모달</li>
-      <li>유저 프로필 사진 업데이트</li>
-    </ul>
-  </li>
+<li>
+**Ethereum ERC-721 contract 제작**
+</li>
+<li>NFT minting</li>
+<li>NFT 판매 등록</li>
+<li>NFT 대여 등록</li>
+<li>등록된 가격만큼 ether 입금시 자동으로 판매 및 대여 기능 수행</li>
+
 </ul>
 </li>
+      <li> 
+<ul>
+<li>
+**GGANBU DAO contract 제작**
+</li>
+<li>투표 안건 제안 </li>
+<li>투표</li>
+<li>구매 / 대여 하고자하는 NFT 등록</li>
+<li>개인이 소유한 NFT 소유권 GGANBU로 이전</li>
+<li>GGANBU 내에서 개인이 소유한 NFT 지분 거래</li>
+<li>지분 출금</li>
+<li>목표 ether 도달시 자동으로 거래 진행</li>
+<li>가입 탈퇴</li>
+<li>지분 추가 예치</li>
+</ul>
+</li>
+      <li> **Multiowner contract 제작**</li>
+      
+    </ul>
+</ul>
+</details>
+<br>
+<details>
+<summary>이민정</summary>
+<ul>
+<li><a href=https://github.com/mjlee0326>Github</a></li>
+<li><a href=https://velog.io/@mjlee0326>Blog</a></li>
+  <li>Position: Back-end 총괄, 소개 자료 및 영상 총괄, Front-end</li>
+  <li>Stack: JavaScript, Node JS, React, Web3.js, Solidity, Mysql</li>
+  <li><span>Contributions</span>
+    <ul>
+      <li>Block Explorer (daemon) 개발</li>
+<li>Blockchain Back-up Database 설계</li>
+<li>백앤드 Restful API 개발</li>
+<li>프론트 메인페이지 개발</li>
+<li>지갑 사용자 관리 부문 개발</li>
+<li>발표/소개 자료 총괄</li>
+<li>발표 영상 편집 총괄</li>
+    </ul>
+  </li>
+      
+</ul>
+</details>
+<br>
+<details>
+<summary>현광수</summary>
+<ul>
+  <li><a href=https://github.com/hyun2>Github</a></li>
+<li><a href=https://dev.tozau.io>Blog</a></li>
+  <li>Position: Front-end 총괄 / web3.js를 이용해 스마트 컨트랙트 호출 </li>
+  <li>Stack: JavaScript, Node JS, React, Web3.js, Solidity</li>
+  <li><span>Contributions</span>
+<ul>
+  <li>
+<ul>
+<li>**프론트엔드 개발**</li>
+<li>
+<ul>
+<li>레이아웃, UI 구성</li>
+<li>일부 모바일 지원</li>
+<li>글로벌 상태(state) 관리</li>
+</ul>
+</li>
+<li>**web3.js를 이용한 블록체인 네트워크와 인터렉션**</li>
+<li>
+<ul>
+<li>지갑 연결</li>
+<li>스마트 컨트랙트 호출</li>
+</ul>
+</li>
+<li>**스마트 컨트랙트 테스트**</li>
+<li>**백엔드 API 테스트**</li>
+</ul>
+</li>
+  
 </ul>
 </details>
