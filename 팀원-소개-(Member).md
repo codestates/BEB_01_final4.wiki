@@ -36,9 +36,10 @@
   <li><span>Contributions</span>
     <ul>
       <li> 
+<p>Ethereum ERC-721 contract 제작</p>
 <ul>
 
-<p>Ethereum ERC-721 contract 제작</p>
+
 
 <li>NFT minting</li>
 <li>NFT 판매 등록</li>
@@ -48,8 +49,9 @@
 </ul>
 </li>
       <li> 
-<ul>
 <p>GGANBU DAO contract 제작</p>
+<ul>
+
 <li>투표 안건 제안 </li>
 <li>투표</li>
 <li>구매 / 대여 하고자하는 NFT 등록</li>
